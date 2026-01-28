@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Play an exciting Rock Paper Scissors game against the computer with stunning visuals and smooth animations">
+    <title>Rock Paper Scissors - Ultimate Showdown</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <div class="container">
+        <header class="game-header">
+            <h1 class="game-title">
+                <span class="title-icon">🎮</span>
+                Rock Paper Scissors
+                <span class="title-icon">🎮</span>
+            </h1>
+            <p class="game-subtitle">Ultimate Showdown Against the Computer</p>
+        </header>
+
+        <div class="scoreboard glass-card">
+            <div class="score-item player-score">
+                <div class="score-label">You</div>
+                <div class="score-value" id="playerScore">0</div>
+            </div>
+            <div class="score-divider">:</div>
+            <div class="score-item computer-score">
+                <div class="score-label">Computer</div>
+                <div class="score-value" id="computerScore">0</div>
+            </div>
+        </div>
+
+        <div class="game-area glass-card">
+            <div class="choices-display">
+                <div class="choice-display player-choice-display">
+                    <div class="choice-label">Your Choice</div>
+                    <div class="choice-icon" id="playerChoiceDisplay">❓</div>
+                </div>
+                <div class="vs-badge">VS</div>
+                <div class="choice-display computer-choice-display">
+                    <div class="choice-label">Computer's Choice</div>
+                    <div class="choice-icon" id="computerChoiceDisplay">❓</div>
+                </div>
+            </div>
+
+            <div class="result-message" id="resultMessage">
+                Choose your weapon!
+            </div>
+
+            <div class="choices-container">
+                <button class="choice-btn" data-choice="rock" aria-label="Choose Rock">
+                    <span class="choice-emoji">🪨</span>
+                    <span class="choice-name">Rock</span>
+                </button>
+                <button class="choice-btn" data-choice="paper" aria-label="Choose Paper">
+                    <span class="choice-emoji">📄</span>
+                    <span class="choice-name">Paper</span>
+                </button>
+                <button class="choice-btn" data-choice="scissors" aria-label="Choose Scissors">
+                    <span class="choice-emoji">✂️</span>
+                    <span class="choice-name">Scissors</span>
+                </button>
+            </div>
+        </div>
+
+        <button class="reset-btn glass-card" id="resetBtn">
+            <span class="reset-icon">🔄</span>
+            Reset Game
+        </button>
+
+        <footer class="game-footer">
+            <p>Made with ❤️ for epic battles</p>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
